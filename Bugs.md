@@ -12,4 +12,6 @@ This code will not be perfect, but it is just for me to learn and help others.
 <br />
 ~[Maybe] Small blank box under certain times
 <br />
-~[Soon] All times are 1 second ahead from real time.
+
+## Fixed Issues
+~<s>All times are 1 second ahead from real time.</s>
